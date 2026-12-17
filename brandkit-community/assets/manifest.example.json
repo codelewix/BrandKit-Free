@@ -1,0 +1,30 @@
+{
+  "brand": "Example",
+  "approval": "pending",
+  "visual_review": "pending",
+  "deliverables": {
+    "strategy": [],
+    "logo": [],
+    "palette": [],
+    "typography": [],
+    "guide": [],
+    "provenance": []
+  },
+  "fonts": [
+    {
+      "family": "Example",
+      "source": "",
+      "redistributable": true,
+      "files": [],
+      "license_file": ""
+    }
+  ],
+  "contrast": [
+    {
+      "foreground": "#000000",
+      "background": "#FFFFFF",
+      "large_text": false
+    }
+  ],
+  "status": "partial"
+}
