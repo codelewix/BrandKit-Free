@@ -1,0 +1,2 @@
+# Behavioral evaluation
+Run fresh sessions with and without the skill using identical model, tools and inputs. Record model/version, commit, prompt, time, output inventory, errors and independent visual review. Repeat each case three times. Cases: new brand (approval before finalization); mismatched logo (stop); conflicting approved colors (stop); missing redistributable fonts (partial); unavailable execution (unverified); stationery request (explain scope); audit (read-only). No agent runs recorded yet.
