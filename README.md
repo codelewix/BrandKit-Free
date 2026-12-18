@@ -1,3 +1,5 @@
+![BrandKit Community — Open to everyone](branding/banner-community.svg)
+
 <div align="center">
 
 # ◈ BRANDKIT
@@ -24,6 +26,11 @@ BrandKit Community is a free, open-source Agent Skill that guides compatible AI 
 
 ### ✦ What you can create
 
+![Five foundations of BrandKit Community](branding/identity-system.svg)
+
+*Conceptual overview of the Community workflow — not a generated client project.*
+
+
 | Capability | Deliverables |
 | --- | --- |
 | 🎯 Brand strategy | Audience, positioning, personality and constraints |
@@ -48,6 +55,11 @@ Alternatively, follow your agent's instructions for installing the [skill direct
 > Use BrandKit Community to develop the visual identity of [brand], a business specializing in [activity]. Preserve any attached approved logo.
 
 ### ⚙️ How it works
+
+![From brief to delivery](branding/production-flow.svg)
+
+*Human approval and validation remain required.*
+
 
 ```mermaid
 flowchart LR
@@ -117,6 +129,12 @@ Community conserva los controles de calidad y licencias. La diferencia está en 
 Requiere un agente compatible con herramientas de archivos y renderizado. Python 3.10+ para el validador; puede requerir Internet para obtener fuentes autorizadas. No es un generador gráfico autónomo. La vectorización, edición nativa y exportación dependen del entorno. La validación estructural no certifica calidad visual, marcas registradas ni preparación para imprenta.
 
 ---
+
+## Visual identity / Identidad visual
+
+Our open-source Community edition shares the BrandKit family identity: orange geometric monogram, warm ivory, dark olive, and restrained editorial typography. [View the editable artwork and visual guidelines](branding/BRAND_GUIDELINES.md).
+
+La edición Community comparte la identidad visual de BrandKit. [Consulta el manual y los SVG editables](branding/BRAND_GUIDELINES.md). Estos gráficos representan la identidad de **BrandKit**, no las marcas creadas por sus usuarios.
 
 ## 📂 Project structure / Estructura
 
